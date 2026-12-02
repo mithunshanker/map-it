@@ -109,7 +109,7 @@ export function WorkSection() {
                 <div className="relative mt-5 aspect-[16/10] w-full overflow-hidden rounded-xl border border-slate/15 bg-surface">
                   <Image
                     src={project.screenshot}
-                    alt={`${project.client} screenshot`}
+                    alt={`${project.client} — ${project.headline}`}
                     fill
                     sizes="(max-width: 768px) 100vw, 540px"
                     className="object-cover object-top"
