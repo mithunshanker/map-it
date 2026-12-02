@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --mapit-green: #04724d;
+  --mapit-green-hover: #03593c;
+  --mapit-canvas: #f4f4f9;
+  --mapit-mint: #b8dbd9;
+  --mapit-slate: #586f7c;
+  --mapit-ink: #000000;
+  --mapit-surface: #ffffff;
+  --mapit-hairline: rgba(88, 111, 124, 0.2);
+}
+
+@theme inline {
+  --color-canvas: var(--mapit-canvas);
+  --color-surface: var(--mapit-surface);
+  --color-emerald: var(--mapit-green);
+  --color-emerald-hover: var(--mapit-green-hover);
+  --color-mint: var(--mapit-mint);
+  --color-slate: var(--mapit-slate);
+  --color-ink: var(--mapit-ink);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--mapit-canvas);
+  color: var(--mapit-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Quiet cartographic grid derived from MapIt Technologies coordinate language */
+.bg-route-grid {
+  background-image:
+    linear-gradient(to right, rgba(88, 111, 124, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(88, 111, 124, 0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-route-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(184, 219, 217, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(184, 219, 217, 0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
